@@ -1,4 +1,4 @@
-FROM docker.io/library/node:26.13.1-trixie
+FROM docker.io/library/node:26.14.0-trixie
 COPY action.bash package.json package-lock.json /action/
 WORKDIR /action/
 RUN npm install
